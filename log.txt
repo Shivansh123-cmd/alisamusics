@@ -1,0 +1,908 @@
+[12-Mar-26 23:29:44 - INFO] - Clonify.core.dir - Directories Updated.
+[12-Mar-26 23:29:45 - INFO] - Clonify.core.git - Fetching updates from upstream repository...
+[12-Mar-26 23:29:45 - INFO] - Clonify.misc - 𝗗𝗔𝗧𝗔𝗕𝗔𝗦𝗘 𝗟𝗢𝗔𝗗 𝗕𝗔𝗕𝗬🍫........
+[12-Mar-26 23:29:45 - INFO] - Clonify.core.bot - Starting Bot...
+[12-Mar-26 23:29:48 - INFO] - Clonify.misc - 𝗦𝗨𝗗𝗢 𝗨𝗦𝗘𝗥 𝗗𝗢𝗡𝗘✨🎋.
+[12-Mar-26 23:29:55 - INFO] - Clonify.core.bot - Music Bot Started as ˹𝐀ʟɪꜱᴀ ꭙ 𝐌ᴜꜱɪᴄ ♪˼ [ ɴᴏ ᴀᴅs ]™ 
+[12-Mar-26 23:29:55 - INFO] - Clonify.plugins - 𝐀𝐥𝐥 𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐋𝐨𝐚𝐝𝐞𝐝 𝐁𝐚𝐛𝐲🥳...
+[12-Mar-26 23:29:55 - INFO] - Clonify.core.userbot - Starting Assistants...
+[12-Mar-26 23:29:58 - INFO] - Clonify.core.userbot - Assistant Started as <a href=tg://user?id=8533106048>alisa x assistant</a>
+[12-Mar-26 23:29:58 - INFO] - Clonify.core.call - Starting PyTgCalls Client...
+
+[12-Mar-26 23:30:05 - INFO] - root - Restarting all cloned bots........
+[12-Mar-26 23:31:05 - ERROR] - root - Invalid or expired token for bot: 7757024708:AAFplLHtMBAQjjOsunBIoGVCeORRUOok02g
+[12-Mar-26 23:31:05 - INFO] - Clonify - ╔═════ஜ۩۞۩ஜ════╗
+  ☠︎︎𝗠𝗔𝗗𝗘 𝗕𝗬 𝗣𝗿𝗼𝗕𝗼t𝘀☠︎︎
+╚═════ஜ۩۞۩ஜ════╝
+[13-Mar-26 04:56:47 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-172579' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 05:01:21 - ERROR] - pyrogram.dispatcher - 'NoneType' object has no attribute 'id'
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/dispatcher.py", line 373, in handler_worker
+    await handler.callback(self.client, *args)
+  File "/app/Clonify/utils/decorators/admins.py", line 159, in wrapper
+    return await mystic(client, message, _)
+  File "/app/Clonify/plugins/admins/auth.py", line 24, in auth
+    token = await int_to_alpha(user.id)
+AttributeError: 'NoneType' object has no attribute 'id'
+[13-Mar-26 05:01:31 - ERROR] - pyrogram.dispatcher - 'NoneType' object has no attribute 'id'
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/dispatcher.py", line 373, in handler_worker
+    await handler.callback(self.client, *args)
+  File "/app/Clonify/utils/decorators/admins.py", line 159, in wrapper
+    return await mystic(client, message, _)
+  File "/app/Clonify/plugins/admins/auth.py", line 24, in auth
+    token = await int_to_alpha(user.id)
+AttributeError: 'NoneType' object has no attribute 'id'
+[13-Mar-26 06:28:51 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 07:40:21 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 117, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 09:32:34 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-435375' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=TypeError("argument of type 'NoneType' is not iterable")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 309, in change_stream
+    if "live_" in queued:
+TypeError: argument of type 'NoneType' is not iterable
+[13-Mar-26 09:47:50 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-455138' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 09:53:10 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 117, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 10:12:43 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-490240' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:16:24 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-493960' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:19:40 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-499847' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:22:03 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-504753' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:23:52 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-507310' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:26:20 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-509910' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:29:04 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-512031' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:32:37 - ERROR] - pyrogram.dispatcher - argument of type 'NoneType' is not iterable
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/dispatcher.py", line 373, in handler_worker
+    await handler.callback(self.client, *args)
+  File "/app/Clonify/utils/decorators/admins.py", line 114, in wrapper
+    return await mystic(client, message, _, chat_id)
+  File "/app/Clonify/plugins/admins/skip.py", line 105, in skip
+    if "live_" in queued:
+TypeError: argument of type 'NoneType' is not iterable
+[13-Mar-26 10:34:25 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-517938' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:37:44 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-521462' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:42:44 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-526806' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:46:22 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-530095' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:51:22 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-535009' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:55:54 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-539747' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:56:19 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-540112' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 10:59:54 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-543751' coro=<Call.decorators.<locals>.stream_end_handler1() done, defined at /app/Clonify/core/call.py:509> exception=NameError("name 'telegram_markup' is not defined")>
+Traceback (most recent call last):
+  File "/app/Clonify/core/call.py", line 513, in stream_end_handler1
+    await self.change_stream(client, update.chat_id)
+  File "/app/Clonify/core/call.py", line 447, in change_stream
+    button = telegram_markup(_, chat_id)
+NameError: name 'telegram_markup' is not defined. Did you mean: 'stream_markup'?
+[13-Mar-26 11:01:48 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 11:33:06 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571678' coro=<Session.recv_worker() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:320> exception=AttributeError("'NoneType' object has no attribute 'read'")>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 324, in recv_worker
+    packet = await self.connection.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/connection.py", line 87, in recv
+    return await self.protocol.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp_abridged.py", line 47, in recv
+    length = await super().recv(1)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp.py", line 161, in recv
+    self.reader.read(length - len(data)),
+AttributeError: 'NoneType' object has no attribute 'read'
+[13-Mar-26 11:33:07 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571762' coro=<Session.recv_worker() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:320> exception=AttributeError("'NoneType' object has no attribute 'read'")>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 324, in recv_worker
+    packet = await self.connection.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/connection.py", line 87, in recv
+    return await self.protocol.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp_abridged.py", line 47, in recv
+    length = await super().recv(1)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp.py", line 161, in recv
+    self.reader.read(length - len(data)),
+AttributeError: 'NoneType' object has no attribute 'read'
+[13-Mar-26 11:33:08 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571857' coro=<Session.recv_worker() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:320> exception=AttributeError("'NoneType' object has no attribute 'read'")>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 324, in recv_worker
+    packet = await self.connection.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/connection.py", line 87, in recv
+    return await self.protocol.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp_abridged.py", line 47, in recv
+    length = await super().recv(1)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp.py", line 161, in recv
+    self.reader.read(length - len(data)),
+AttributeError: 'NoneType' object has no attribute 'read'
+[13-Mar-26 11:33:08 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571859' coro=<Session.recv_worker() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:320> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 324, in recv_worker
+    packet = await self.connection.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/connection.py", line 87, in recv
+    return await self.protocol.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp_abridged.py", line 47, in recv
+    length = await super().recv(1)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp.py", line 160, in recv
+    chunk = await asyncio.wait_for(
+  File "/usr/local/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/usr/local/lib/python3.10/asyncio/streams.py", line 669, in read
+    await self._wait_for_data('read')
+  File "/usr/local/lib/python3.10/asyncio/streams.py", line 487, in _wait_for_data
+    raise RuntimeError(
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:08 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571257' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 324, in recv_worker
+    packet = await self.connection.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/connection.py", line 87, in recv
+    return await self.protocol.recv()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp_abridged.py", line 47, in recv
+    length = await super().recv(1)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/connection/transport/tcp/tcp.py", line 160, in recv
+    chunk = await asyncio.wait_for(
+  File "/usr/local/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/usr/local/lib/python3.10/asyncio/streams.py", line 669, in read
+    await self._wait_for_data('read')
+  File "/usr/local/lib/python3.10/asyncio/streams.py", line 487, in _wait_for_data
+    raise RuntimeError(
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:08 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571647' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:08 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571325' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:09 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571399' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:09 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571755' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:09 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571495' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:10 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571842' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:10 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571845' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:10 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571835' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:33:10 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571582' coro=<Session.restart() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/session/session.py:201> exception=RuntimeError('read() called while another coroutine is already waiting for incoming data')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 126, in start
+    await self.send(raw.functions.Ping(ping_id=0), timeout=self.START_TIMEOUT)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 203, in restart
+    await self.start()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 165, in start
+    await self.stop()
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 191, in stop
+    await self.recv_task
+RuntimeError: read() called while another coroutine is already waiting for incoming data
+[13-Mar-26 11:38:23 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571226' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:23 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571227' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:23 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571230' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:23 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571231' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:23 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571232' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:39 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571328' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:39 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571406' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:41 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571626' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:41 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571653' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:42 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571747' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:42 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571756' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:42 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571760' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:43 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571846' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 11:38:43 - ERROR] - asyncio - Task exception was never retrieved
+future: <Task finished name='Task-571847' coro=<Client.handle_updates() done, defined at /usr/local/lib/python3.10/site-packages/pyrogram/client.py:674> exception=TimeoutError('Request timed out')>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/client.py", line 717, in handle_updates
+    diff = await self.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/methods/advanced/invoke.py", line 94, in invoke
+    r = await session.invoke(
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 445, in invoke
+    return await self.invoke(query, retries - 1, timeout)
+  [Previous line repeated 7 more times]
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 435, in invoke
+    raise e from None
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+  File "/usr/local/lib/python3.10/site-packages/pyrogram/session/session.py", line 384, in send
+    raise TimeoutError("Request timed out")
+TimeoutError: Request timed out
+[13-Mar-26 12:18:41 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 12:22:27 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 14:37:26 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 14:40:54 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 14:41:09 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 14:42:45 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 14:44:12 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 14:46:14 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
+[13-Mar-26 14:47:11 - ERROR] - Clonify.plugins.play.play - FileNotFoundError
+Traceback (most recent call last):
+  File "/app/Clonify/plugins/play/play.py", line 470, in play_commnd
+    await stream(
+  File "/app/Clonify/utils/stream/stream.py", line 153, in stream
+    await PRO.join_call(chat_id, original_chat_id, file_path, video=status, image=thumbnail)
+  File "/app/Clonify/core/call.py", line 251, in join_call
+    await assistant.join_group_call(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/methods/groups/join_group_call.py", line 168, in join_group_call
+    await FileManager.check_file_exist(
+  File "/usr/local/lib/python3.10/site-packages/pytgcalls/file_manager.py", line 47, in check_file_exist
+    if S_ISFIFO(os.stat(path).st_mode):
+FileNotFoundError: [Errno 2] No such file or directory: 'None'
