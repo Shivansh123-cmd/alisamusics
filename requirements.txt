@@ -24,7 +24,7 @@ instaloader
 kurigram==2.2.6
 lexica-api
 motor
-mysql-connector-python==9.0.0
+mysql-connector-python==9.6.0
 numpy
 openai==0.28.0
 opencv-python
